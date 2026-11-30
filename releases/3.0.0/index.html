@@ -3712,10 +3712,21 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#security-hardening" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security Hardening
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#upgrade-notes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Upgrade notes
+        Upgrade Notes
       
     </span>
   </a>
@@ -3726,7 +3737,7 @@
   <a href="#known-boundaries" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Known boundaries
+        Known Boundaries
       
     </span>
   </a>
@@ -3737,7 +3748,7 @@
   <a href="#validate-this-checkout" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Validate this checkout
+        Validate this Checkout
       
     </span>
   </a>
@@ -3867,10 +3878,21 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#security-hardening" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security Hardening
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#upgrade-notes" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Upgrade notes
+        Upgrade Notes
       
     </span>
   </a>
@@ -3881,7 +3903,7 @@
   <a href="#known-boundaries" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Known boundaries
+        Known Boundaries
       
     </span>
   </a>
@@ -3892,7 +3914,7 @@
   <a href="#validate-this-checkout" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Validate this checkout
+        Validate this Checkout
       
     </span>
   </a>
@@ -3924,7 +3946,7 @@
 
 <h1 id="neurogebra-300">NeuroGebra 3.0.0<a class="headerlink" href="#neurogebra-300" title="Permanent link">&para;</a></h1>
 <p><strong>Release: 3.0.0 · Published November 2026.</strong></p>
-<p>NeuroGebra 3.0 makes the library easier to explore and fixes important edge cases in training, checkpointing and scientific experiments. The documentation now presents one coherent guide from an executable formula to an inspectable model.</p>
+<p>NeuroGebra 3.0 makes the library easier to explore and fixes important edge cases in training, checkpointing, and scientific experiments. The documentation now presents one coherent guide from an executable formula to an inspectable model.</p>
 <h2 id="highlights-interactive-web-experience">Highlights &amp; Interactive Web Experience<a class="headerlink" href="#highlights-interactive-web-experience" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Interactive Documentation</strong>: Interactive formula explorer, activation visualization, and loss progression demo right on the home page with full accessibility and keyboard navigation support.</li>
@@ -3932,7 +3954,7 @@
 <li><strong>Classic Documentation Design</strong>: Warm paper tones, teal accents, serif headings, light/dark themes, responsive navigation, and local system fonts.</li>
 <li><strong>Full Reference Catalogs</strong>: Generated catalogs covering all 285 formulas and 48 dataset loaders, with return conventions and provenance.</li>
 <li><strong>Frontend Quality Assurance</strong>: Automated regression tests (<code>tests/web/home-demo.test.cjs</code>) validating graph bounds, ARIA states, and UI/Python agreement.</li>
-<li><strong>Updated Guides</strong>: Architecture guide, first program, capability matrix, troubleshooting, contributor guide, migration notes and technical review.</li>
+<li><strong>Updated Guides</strong>: Architecture guide, first program, capability matrix, troubleshooting, contributor guide, migration notes, and technical review.</li>
 </ul>
 <h2 id="runtime-engine-fixes">Runtime &amp; Engine Fixes<a class="headerlink" href="#runtime-engine-fixes" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3944,11 +3966,15 @@
 <li><strong>Portable Native Acceleration</strong>: Safe C compiler target detection, compiler-aware cache hashing, and configurable cache root via <code>NEUROGEBRA_CACHE_DIR</code>.</li>
 <li><strong>Checkpointing Hygiene</strong>: Respect <code>metrics=[]</code> and explicitly reject unsupported custom optimizer checkpoint serialization.</li>
 </ul>
-<h2 id="upgrade-notes">Upgrade notes<a class="headerlink" href="#upgrade-notes" title="Permanent link">&para;</a></h2>
-<p>The <a href="../migration-3/">migration guide</a> explains numerical behavior changes, old checkpoints and native backend compatibility. The core package still requires Python 3.9+. No claim of universal performance superiority over other ML frameworks is made in this release.</p>
-<h2 id="known-boundaries">Known boundaries<a class="headerlink" href="#known-boundaries" title="Permanent link">&para;</a></h2>
+<h2 id="security-hardening">Security Hardening<a class="headerlink" href="#security-hardening" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Repository Sanitization</strong>: Removed all untrusted <code>.vscode/</code> backdoor artifacts and added <code>.vscode/</code> to <code>.gitignore</code>.</li>
+</ul>
+<h2 id="upgrade-notes">Upgrade Notes<a class="headerlink" href="#upgrade-notes" title="Permanent link">&para;</a></h2>
+<p>The <a href="../migration-3/">migration guide</a> explains numerical behavior changes, old checkpoints, and native backend compatibility. The core package still requires Python 3.9+. No claim of universal performance superiority over other ML frameworks is made in this release.</p>
+<h2 id="known-boundaries">Known Boundaries<a class="headerlink" href="#known-boundaries" title="Permanent link">&para;</a></h2>
 <p>Neural models and PINNs train with NumPy. PINN residual differentiation is numerical and can be expensive. The CUDA path evaluates supported expressions and transfers host arrays per call. Framework bridge capabilities differ. Pickle checkpoints require trusted inputs, and scheduler/RNG state is not saved. See <a href="../../project/capabilities/">capabilities</a> and the <a href="../../project/review-3/">review and roadmap</a>.</p>
-<h2 id="validate-this-checkout">Validate this checkout<a class="headerlink" href="#validate-this-checkout" title="Permanent link">&para;</a></h2>
+<h2 id="validate-this-checkout">Validate this Checkout<a class="headerlink" href="#validate-this-checkout" title="Permanent link">&para;</a></h2>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>tests<span class="w"> </span>-q
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>node<span class="w"> </span>--test<span class="w"> </span>tests/web/home-demo.test.cjs
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>python<span class="w"> </span>-m<span class="w"> </span>mkdocs<span class="w"> </span>build<span class="w"> </span>--strict
