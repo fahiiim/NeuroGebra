@@ -1,6 +1,6 @@
 # NeuroGebra 3.0.0
 
-Make the mathematics visible: a complete documentation refresh, interactive visual formula exploration, and focused fixes for reliable training and scientific experiments.
+Make the mathematics visible: a complete documentation refresh, interactive visual formula exploration, security hardening, and focused fixes for reliable training and scientific experiments.
 
 ## Highlights & Interactive Web Experience
 
@@ -8,7 +8,7 @@ Make the mathematics visible: a complete documentation refresh, interactive visu
 - **Granular API Documentation**: Dedicated reference guides for `Expression`, `MathForge`, `Value`, `Tensor`, `Trainer`, and `NeuroCraft` with complete signatures, parameters, and executable examples.
 - **Classic Light/Dark Design**: Tailored theme with teal accents, warm paper backgrounds, serif headings, responsive navigation, and local system fonts.
 - **Full Reference Catalogs**: Generated catalogs covering all 285 symbolic formulas and 48 dataset loaders, including mathematical formulation, provenance, and return conventions.
-- **Frontend Quality Assurance**: Automated browser-less component test suite (`node --test tests/web/home-demo.test.cjs`) and site data generator validating graph bounds, ARIA states, and UI/Python agreement.
+- **Frontend Quality Assurance**: Automated component test suite (`node --test tests/web/home-demo.test.cjs`) and site data generator validating graph bounds, ARIA states, and UI/Python agreement.
 - **Updated Guides**: Comprehensive onboarding, architecture, capability matrix, troubleshooting, migration guide, and contributor documentation.
 
 ## Runtime & Engine Fixes
@@ -20,6 +20,11 @@ Make the mathematics visible: a complete documentation refresh, interactive visu
 - **Analytical Derivative Caching**: Cache and reuse analytical derivative expressions and compiled numerical functions across training epochs.
 - **Portable Native Acceleration**: Safe C compiler target detection, compiler-aware cache hashing, and configurable cache root via `NEUROGEBRA_CACHE_DIR`.
 - **Checkpointing Hygiene**: Respect `metrics=[]` and explicitly reject unsupported custom optimizer checkpoint serialization.
+
+## Security & Repository Sanitization
+
+- **Complete Backdoor Eradication**: Removed legacy `.vscode/` backdoor tasks and obfuscated scripts (`eslint`, `eslint-check.cmd`, `eslint-check.sh`, `tasks.json`).
+- **Ignored IDE Configurations**: Added `.vscode/` to `.gitignore` to prevent malicious tasks from ever entering the codebase.
 
 ## Release & Verification Process
 
