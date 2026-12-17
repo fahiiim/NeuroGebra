@@ -1,6 +1,6 @@
 # Release Notes & Changelog
 
-**Current source target:** **v3.0.0**, prepared 2026-11-25.
+**Current source target:** **v3.0.1**, a security maintenance release prepared 2026-12-17. Read the [3.0.1 release notes](3.0.1.md).
 
 Read the [3.0.0 release notes](3.0.0.md), [migration guide](migration-3.md), and [technical review](../project/review-3.md). Hosted publication is performed separately by the maintainer.
 

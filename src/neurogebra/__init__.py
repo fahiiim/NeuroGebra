@@ -4,10 +4,10 @@ Neurogebra: Neural-powered mathematics for AI developers.
 A unified library bridging symbolic mathematics, numerical computation,
 and deep learning with educational features built-in.
 
-v3.0.0 -- Visible mathematics, reliable training, and a complete documentation guide.
+v3.0.1 -- Visible mathematics, reliable training, and a complete documentation guide.
 """
 
-__version__ = "3.0.0"
+__version__ = "3.0.1"
 __author__ = "Fahim Sarker"
 __email__ = "fahimsarker0805@gmail.com"
 

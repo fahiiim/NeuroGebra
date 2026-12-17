@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-17
+
+### Security
+- Removed malware that a VS Code worm injected through amended force-pushes: `.vscode/` autorun tasks and an obfuscated loader, a fake `helpers/` package with an Ethereum-hosted JavaScript dropper, `setup.py` imports of it, and `.gitignore` edits. No PyPI release ever contained these files.
+- Moved the `v2.6.0`, `v2.6.1`, `v2.7.0`, `v2.8.0`, `v2.8.1`, `v2.8.2` and `v2.8.3` tags to cleaned commits that differ from the originals only by those removals.
+
+### Fixed
+- Restored LF line endings in 74 files that the worm's amend converted to CRLF, so the generated-catalog check passes again.
+
 ### Documentation
 - Introduced a dedicated mathematical-notebook homepage with an activation/derivative explorer, library-generated samples, a reproducible recorded training trace, accessible controls and no-JavaScript fallbacks.
 - Organized navigation around reader tasks; added an examples landing page and focused core API references while retaining legacy core anchors.

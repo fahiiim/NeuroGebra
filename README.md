@@ -18,13 +18,13 @@
   <a href="https://neurogebra.readthedocs.io/">Documentation</a> ·
   <a href="docs/getting-started/first-program.md">Quick start</a> ·
   <a href="docs/api/reference.md">API reference</a> ·
-  <a href="RELEASE_NOTES.md">3.0.0 release notes</a> ·
+  <a href="RELEASE_NOTES.md">3.0.1 release notes</a> ·
   <a href="docs/project/review-3.md">Technical review</a>
 </p>
 
 NeuroGebra is an open-source Python library for learning and experimenting with the mathematics behind machine learning. It brings SymPy formulas, NumPy computation, eager automatic differentiation, neural model building, and training observability into one package.
 
-**This checkout targets 3.0.0.** The source and release notes are prepared locally; publication is a separate maintainer action. See [publishing status](PUBLISHING_STATUS.md).
+**This checkout targets 3.0.1.** The source and release notes are prepared locally; publication is a separate maintainer action. See [publishing status](PUBLISHING_STATUS.md).
 
 ## What you can do
 

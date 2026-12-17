@@ -181,7 +181,8 @@ nav:
       - Troubleshooting: project/troubleshooting.md
       - Contributing: project/contributing.md
       - Documentation design: project/documentation.md
-      - Release notes: releases/3.0.0.md
+      - Security release 3.0.1: releases/3.0.1.md
+      - Release notes 3.0.0: releases/3.0.0.md
       - Migration to 3.0: releases/migration-3.md
       - Release history: releases/index.md
       - Review and roadmap: project/review-3.md

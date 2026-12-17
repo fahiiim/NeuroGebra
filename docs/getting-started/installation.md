@@ -32,10 +32,10 @@ python -m pip install -e ".[dev,docs]"
 
 ```python
 import neurogebra
-print(neurogebra.__version__)  # 3.0.0 from this checkout
+print(neurogebra.__version__)  # 3.0.1 from this checkout
 ```
 
-After the maintainer publishes 3.0.0, it can be pinned with `python -m pip install "neurogebra==3.0.0"`.
+Pin it with `python -m pip install "neurogebra==3.0.1"`.
 
 ## Choose extras deliberately
 
